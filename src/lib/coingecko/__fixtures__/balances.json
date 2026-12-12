@@ -1,0 +1,46 @@
+{
+ "data": {
+  "type": "wallet_balance",
+  "attributes": {
+   "total_value_usd": "1685905742.06849",
+   "balances": [
+    {
+     "network": "solana",
+     "address": "11111111111111111111111111111111",
+     "name": "Solana",
+     "symbol": "SOL",
+     "price_usd": "67.3043161048",
+     "value_usd": "625930370.793811",
+     "h24_price_change_percentage": "1.7872246869"
+    },
+    {
+     "network": "solana",
+     "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+     "name": "World Liberty Financial USD",
+     "symbol": "USD1",
+     "price_usd": "1.0005980835",
+     "value_usd": "500299041.75",
+     "h24_price_change_percentage": "-0.0643221615697155"
+    },
+    {
+     "network": "solana",
+     "address": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+     "name": "Binance Staked SOL",
+     "symbol": "BNSOL",
+     "price_usd": "77.4161588438",
+     "value_usd": "294181403.60644",
+     "h24_price_change_percentage": "-0.313780632970377"
+    },
+    {
+     "network": "solana",
+     "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+     "name": "OFFICIAL TRUMP",
+     "symbol": "TRUMP",
+     "price_usd": "0.8108961928",
+     "value_usd": "46221082.9896",
+     "h24_price_change_percentage": "5.4677107995"
+    }
+   ]
+  }
+ }
+}

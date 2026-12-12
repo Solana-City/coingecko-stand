@@ -1,0 +1,165 @@
+{
+ "data": {
+  "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "type": "token",
+  "attributes": {
+   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "name": "Bonk",
+   "symbol": "Bonk",
+   "image_url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+   "price_usd": "0.000002004494785",
+   "fdv_usd": "176384042.416761",
+   "total_reserve_in_usd": "1338099.97031451170208040389785807468185675620864833264064222158768546667951603591566088398640539766736102256677688529329245849396059648534626828",
+   "volume_usd": {
+    "h24": "1092138.13364835"
+   },
+   "market_cap_usd": "176384042.416761"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "type": "pool"
+     },
+     {
+      "id": "solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "type": "pool"
+     },
+     {
+      "id": "solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ "included": [
+  {
+   "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00000200449478471747800927236067949440632811543540035610587528426714",
+    "name": "Bonk / USDC",
+    "pool_created_at": "2026-05-01T01:08:20Z",
+    "fdv_usd": "176384042.441622",
+    "market_cap_usd": "176384042.441622",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "-0.07",
+     "m30": "0.4",
+     "h1": "-0.4",
+     "h6": "-2.68",
+     "h24": "-2.66"
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "2874.6266878158",
+     "m30": "5743.3718553337",
+     "h1": "11408.9723651059",
+     "h6": "50835.3502943752",
+     "h24": "528870.49428198"
+    },
+    "reserve_in_usd": "188149.0253"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00000200350667647015239338396340652714518482114243",
+    "name": "Bonk / SOL",
+    "pool_created_at": "2026-05-01T00:00:04Z",
+    "fdv_usd": "175995777.432976",
+    "market_cap_usd": "175995777.432975",
+    "price_change_percentage": {
+     "m5": "-0.28",
+     "m15": "0.39",
+     "m30": "-0.38",
+     "h1": "-0.79",
+     "h6": "-2.65",
+     "h24": "-2.87"
+    },
+    "volume_usd": {
+     "m5": "269.8434780912",
+     "m15": "907.1235754416",
+     "m30": "2337.7951700237",
+     "h1": "5019.1740954176",
+     "h6": "30398.2296163706",
+     "h24": "328586.231912363"
+    },
+    "reserve_in_usd": "200139.8766"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00000199434511112223",
+    "name": "Bonk / USDC",
+    "pool_created_at": "2026-06-16T19:28:58Z",
+    "fdv_usd": "175490920.11309",
+    "market_cap_usd": "175490920.11309",
+    "price_change_percentage": {
+     "m5": "-0.67",
+     "m15": "-0.12",
+     "m30": "-1.19",
+     "h1": "-1.06",
+     "h6": "-3.18",
+     "h24": "-3.11"
+    },
+    "volume_usd": {
+     "m5": "57.7242661671",
+     "m15": "168.8561721692",
+     "m30": "611.0438549142",
+     "h1": "866.6391679639",
+     "h6": "5601.1847765657",
+     "h24": "43437.4682471807"
+    },
+    "reserve_in_usd": "62700.712"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    }
+   }
+  }
+ ]
+}

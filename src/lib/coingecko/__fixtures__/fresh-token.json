@@ -1,0 +1,165 @@
+{
+ "data": {
+  "id": "solana_HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+  "type": "token",
+  "attributes": {
+   "address": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+   "name": "Quantum Accelerationism",
+   "symbol": "q/acc",
+   "image_url": "https://assets.geckoterminal.com/nuq0fv77mxfqd6s3ubvpur4xgvs5",
+   "price_usd": "0.00007919555875",
+   "fdv_usd": "79195.5587481452",
+   "total_reserve_in_usd": "11777.7338247640500653809583918",
+   "volume_usd": {
+    "h24": "2000367.36949838"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+      "type": "pool"
+     },
+     {
+      "id": "solana_Bz2Hhp1gzZYFCinDd3N1cNF22JqHaX3h5nJruVktqEPD",
+      "type": "pool"
+     },
+     {
+      "id": "solana_FJDWtcJYrbJvsFeFuB4VaNbTgrs9ib5kYEs3uyXyteEP",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ "included": [
+  {
+   "id": "solana_2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00007919555874814523037109175045610665016781686455507353189291143",
+    "name": "q/acc / SOL",
+    "pool_created_at": "2026-12-03T07:40:25Z",
+    "fdv_usd": "79181.8214399999",
+    "market_cap_usd": null,
+    "price_change_percentage": {
+     "m5": "-3.23",
+     "m15": "-18.88",
+     "m30": "-37.42",
+     "h1": "-11.05",
+     "h6": "21.78",
+     "h24": "279.26"
+    },
+    "volume_usd": {
+     "m5": "387.1268268806",
+     "m15": "7849.472492501",
+     "m30": "11615.7883685607",
+     "h1": "18776.474558153",
+     "h6": "93680.0482228424",
+     "h24": "1867234.9690441"
+    },
+    "reserve_in_usd": "21441.2959"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_Bz2Hhp1gzZYFCinDd3N1cNF22JqHaX3h5nJruVktqEPD",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.000006872402072576980420611920939972225750788189074754506407232783",
+    "name": "q/acc/inu / q/acc",
+    "pool_created_at": "2026-12-03T07:34:36Z",
+    "fdv_usd": "81119.9202428888",
+    "market_cap_usd": null,
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "195.66"
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "1532.135266605"
+    },
+    "reserve_in_usd": "5521.0667"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_6KfJjix7Day6xkWxqCugociWZhgXjMayrb528nk7pump",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+      "type": "token"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_FJDWtcJYrbJvsFeFuB4VaNbTgrs9ib5kYEs3uyXyteEP",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.000078131639462770368191974512207437947530201704899960705131184478",
+    "name": "q/acc / SOL",
+    "pool_created_at": "2026-12-03T08:25:24Z",
+    "fdv_usd": "78131.6394599999",
+    "market_cap_usd": null,
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "-6.73",
+     "m30": "-6.73",
+     "h1": "-6.73",
+     "h6": "16.82",
+     "h24": "-47.18"
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "6.6521656725",
+     "m30": "6.6521656725",
+     "h1": "6.6521656725",
+     "h6": "55.1303781744",
+     "h24": "40577.5041069719"
+    },
+    "reserve_in_usd": "73.2402"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    }
+   }
+  }
+ ]
+}

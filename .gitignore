@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.DS_Store
+.vercel
+
+# Secrets: only the empty example is tracked
+.env*
+!.env.example
+next-env.d.ts

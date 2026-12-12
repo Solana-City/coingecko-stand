@@ -1,0 +1,55 @@
+{
+ "data": [
+  {
+   "id": "solana_So11111111111111111111111111111111111111112",
+   "type": "token",
+   "attributes": {
+    "address": "So11111111111111111111111111111111111111112",
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+    "price_usd": "67.3043161048",
+    "fdv_usd": "935522121.249116",
+    "total_reserve_in_usd": "16078404356.38474184405294310256973299585181433562503454608843238899592628868151141540099941829320613402714115348910257493129150644",
+    "volume_usd": {
+     "h24": "2896349248.36553"
+    },
+    "market_cap_usd": "933600387.200374"
+   }
+  },
+  {
+   "id": "solana_JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "type": "token",
+   "attributes": {
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+    "price_usd": "0.2302903396",
+    "fdv_usd": "1580133803.07657",
+    "total_reserve_in_usd": "3223063.36033717362183086233890303326147735473267099293903826745150510273779689297234866691065",
+    "volume_usd": {
+     "h24": "8135328.4254417"
+    },
+    "market_cap_usd": "764418661.395669"
+   }
+  },
+  {
+   "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "type": "token",
+   "attributes": {
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "image_url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+    "price_usd": "0.000002004494785",
+    "fdv_usd": "176384042.416761",
+    "total_reserve_in_usd": "1338099.97031451170208040389785807468185675620864833264064222158768546667951603591566088398640539766736102256677688529329245849396059648534626828",
+    "volume_usd": {
+     "h24": "1092138.13364835"
+    },
+    "market_cap_usd": "176384042.416761"
+   }
+  }
+ ]
+}
